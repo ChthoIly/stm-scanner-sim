@@ -1,0 +1,16 @@
+[project]
+name = "stm-scanner-sim"
+version = "0.1.0"
+description = "四象限压电蜂鸣片 STM 扫描头运动学仿真（PROCTECH 3MC3 课程项目）"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["stm_scanner*"]

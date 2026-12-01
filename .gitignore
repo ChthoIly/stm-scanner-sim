@@ -1,0 +1,66 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 打包 / 安装产物
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ===== 测试 / 静态检查缓存 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== 仿真输出 =====
+# outputs/ 下的 7 张图和截图被 README 引用，需要入库；
+# 用 `demo --out` 输出到其它目录的临时结果不入库
+outputs/*
+!outputs/app_screenshot.png
+!outputs/fig*.png
+scratch/
+tmp/
+*.npz
+*.npy
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 操作系统 / 云盘 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.gdoc
+*.gsheet
+*.gslides
+~$*
+
+# ===== 环境变量 / 密钥 =====
+.env
+.env.*
